@@ -1,16 +1,21 @@
-## Hi there 👋
+<p align="center"> " CHAMPAGNE, COCAINE, GASOLINE. "
+<p align="center">
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=qq0ddb23qffsi0pz9w33ytzd6&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=ffffff&bar_color_cover=false">
+  </a>
+</p>
 
-<!--
-**starkIucks/starkIucks** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
+<details>
+  <summary><b>Please Read</b></summary>
+<div align="center">
 
-Here are some ideas to get you started:
+My name is Will. I am a nineteen year old gay man. Those under 16 IWC.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a NON-SHARING selfshipper. I'm anti-harassment though, if you're a double just block & move on, I'll do the same.
+
+I may come off as cold/awkward. Lmk if you need me to adjust my behaviour.
+
+</div>
+</details>
+</div>

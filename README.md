@@ -1,4 +1,4 @@
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ"CHAMPAGNE,ㅤㅤCOCAINE,ㅤㅤGASOLINE."
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ"CHAMPAGNE,ㅤㅤCOCAINE,ㅤㅤGASOLINE."
 
 <div align="center">
 <table>

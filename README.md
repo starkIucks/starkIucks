@@ -23,9 +23,9 @@
         <br>
         I'm a non-sharing selfshipper.
 <br>
-        I am an ID kin of Will Graham.
+        I am an adult and would prefer
         <br>
-        "Doubles" will be blocked.
+        that those under 16 do not frq me.
       </details>
       <details>
         <summary> 　　DNI</summary>
